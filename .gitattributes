@@ -1,0 +1,2 @@
+# 知识库全是纯文本，统一 LF，避免 Windows 下每次提交出现换行符告警与 diff 噪声
+* text=auto eol=lf
